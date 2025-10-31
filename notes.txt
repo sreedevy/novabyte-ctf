@@ -1,0 +1,4 @@
+Meeting notes:
+- AES key rotation policy
+- Key: NovaByteCTF2025!DecryptThisNow!!
+- Use CBC mode only
